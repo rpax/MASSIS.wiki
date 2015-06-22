@@ -11,13 +11,17 @@ Some of the dependencies of the project aren't in any public maven repository (s
 The installation process of MASSIS is minimal. In fact, if the environment designer is not needed, it does not require installation at all. For using MASSIS' SweetHome3D plugins, the MASSIS plugin file (`rpax.tfg.sh3d.plugins.metadata.MASSISMetadataPlugin.jar`) must be placed in the SweetHome3D plugin folder. Depending on the OS, it can be one of the following:
 * Windows
  * Windows Vista, Windows 7 & Windows 8
-`C:\Users\<user>\AppData\Roaming\eTeks\Sweet Home 3D\plugins`
+
+  `C:\Users\<user>\AppData\Roaming\eTeks\Sweet Home 3D\plugins`
  * Windows XP
-`C:\Documents and Settings\<user>\Application Data\eTeks\Sweet Home 3D\plugins`
+
+  `C:\Documents and Settings\<user>\Application Data\eTeks\Sweet Home 3D\plugins`
 * MAC OS X
-`~/Library/Application Support/eTeks/Sweet Home 3D/plugins`
+
+  `~/Library/Application Support/eTeks/Sweet Home 3D/plugins`
 * Linux & Unix
-`~/.eteks/sweethome3d/plugins`
+
+  `~/.eteks/sweethome3d/plugins`
 
 # Environment creation
 ## Launching the environment editor
