@@ -1,3 +1,3 @@
-* What is MASSIS?
+* About MASSIS
 * MASSIS Features
 * Getting Started
